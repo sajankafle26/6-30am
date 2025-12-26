@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=s, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .demo p:first-child{ background: skyblue !important;}
+        .demo p:last-child{ background: pink !important;}
+        .demo p:nth-child(3), .demo p:nth-child(4){ background: brown;}
+         .demo p:nth-child(odd){ background: blue; color: yellow;}
+         .demo p:nth-child(even){ background: orange; color: green;}
+         a:visited{ color: red;}
+         a:link{ color: yellow;}
+         a:hover{ color: aqua;}
+         a:active{ color: brown;}
+         :root 
+         {
+            --brand: #e30c0c;
+            --size: 100px;
+         }
+         .box
+         {
+            background: var(--brand); width: var(--size); height: var(--size);
+         }
+    </style>
+</head>
+
+<body>
+    <div class="box"></div>
+    <h2>Pseudo Class is specific state or condition of element (:)</h2>
+    <h4>Structural and positional pseudo-classes:</h4>
+    <div class="demo">
+        <p>Lorem, ipsum dolor.</p>
+        <p>Lorem, ipsum dolor.</p>
+        <p>Lorem, ipsum dolor.</p>
+        <p>Lorem, ipsum dolor.</p>
+        <p>Lorem, ipsum dolor.</p>
+        <p>Lorem, ipsum dolor.</p>
+    </div>
+    <h4>Anchor states</h4>
+    <a href="https://fb.com">Fb</a>  <a href="https://evegwvggsvgsa.com">Not open website</a>
+</body>
+
+</html>

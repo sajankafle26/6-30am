@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        li{ position: relative; display: inline-block;}
+        li::after{ content: ''; width: 0%; height: 2px; background: #000; position: absolute; left: 0; bottom: 0; transition: 3s;}
+        li:hover::after{ width: 100%;}
+
+        .title{ width: 800px; height: 40px; background: green; margin:40px  auto; position: relative;}
+        .title::before{ content: ''; position: absolute; left: -0px; top: -37px; border: 19px solid; border-color: transparent #011201 #011201 transparent;}
+    </style>
+</head>
+<body>
+    <nav>
+        <li>Home</li>
+    </nav>
+
+    <div class="title"></div>
+</body>
+</html>

@@ -1,0 +1,64 @@
+$b: #ec111100;
+$s: 200px;
+
+@mixin res 
+{
+    @media(max-width: 600px)
+    {
+        @content;
+    }
+}
+
+.box {
+    border: 2px solid $b;
+    display: flex;
+    justify-content: space-between;
+    width: $s;
+    height: $s;
+}
+
+@import 'nav';
+
+
+@mixin flex($jc: space-between, $ai: center) {
+    display: flex;
+    justify-content: $jc;
+    align-items: $ai;
+}
+
+.left {
+    @include flex;
+}
+
+.mid {
+    @include flex(end, start);
+}
+
+.bb {
+    border: 2px solid yellow;
+    padding: 40px/50px*100%;
+}
+
+.cleft {
+    @extend .bb;
+    background: blue;
+}
+
+.con {
+    width: 1200px;
+    margin: auto;
+    text-align: justify;
+}
+
+.bg1 {
+    background: pink;
+    @include flex;
+    @include res { background: orange; display: block;}
+}
+
+.bg2 {
+    background: skyblue;
+     @include flex;
+     gap: 30px;
+      @include res { background: brown; display: block;}
+}

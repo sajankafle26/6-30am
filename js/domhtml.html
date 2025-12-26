@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>This is demo</h1>
+    <button onclick="document.querySelector('h1').innerText='Hello sir'">Change Text</button>
+
+    <img id="img" width="100" src="https://www.alleycat.org/wp-content/uploads/2019/03/FELV-cat.jpg" alt="">
+    <button
+        onclick="document.querySelector('#img').src='https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRzn3HWOxRVDzJuE0KoB7tAMLYZzMab_9142g&s'">Dog</button>
+    <hr>
+    <input type="password" name="" id="pass">
+    <button onclick="abc()" id="btn">show</button>
+    <script>
+        function abc() {
+            if (document.querySelector('#pass').type == 'password') {
+                document.querySelector('#pass').type = 'text'
+                document.querySelector('#btn').innerText = 'hide'
+            }
+            else {
+                document.querySelector('#pass').type = 'password'
+                document.querySelector('#btn').innerText = 'show'
+            }
+        }
+    </script>
+
+</body>
+
+</html>

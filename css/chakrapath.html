@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{ margin: 0; padding: 0; box-sizing: border-box;}
+        ul{ margin: 60px; list-style: none;}
+        li{ border-bottom: 1px solid #999; padding-bottom: 10px; position: relative; padding-top: 10px;}
+        li::before{content: ''; width: 1px; height: 100%; background: #000; position: absolute; left: -5px; top: 0;}
+        li::after{ content: ''; width: 7px; height: 7px; background: #fff; border: 2px solid black; position: absolute; left: -10px; top: -2px; border-radius: 50%;}
+        li:first-child::after{ background: #000;}
+    </style>
+</head>
+<body>
+    <ul>
+        <li>
+            <p>२ मिनेट अगाडि | समसामयिक</p>
+            <h4>माथिल्लो मुस्ताङ जान विदेशीलाई दैनिक ५० डलर शुल्क</h4>
+        </li>
+    </ul>
+    
+</body>
+</html>

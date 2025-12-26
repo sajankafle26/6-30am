@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        aside{ width: 200px; height: 100vh; background: green; position: fixed; left: -200px; top: 0; transition: 0.9s;}
+        .aa{ left: 0;}
+        .aab{ margin-left: 200px;}
+        button{ transition: 0.9s;}
+    </style>
+</head>
+<body>
+    <button>Menu</button>
+    <aside></aside>
+    <script>
+        document.querySelector('button').addEventListener('click', abc)
+        function abc()
+        {
+            document.querySelector('aside').classList.toggle('aa')
+            document.querySelector('button').classList.toggle('aab')
+        }
+    </script>
+</body>
+</html>

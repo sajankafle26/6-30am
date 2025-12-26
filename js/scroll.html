@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{ height: 1900px;}
+        .box{ width: 100px; height: 100px; background: orange; position: fixed; top: 0; display: none;}
+        .show{ display: block;}
+    </style>
+</head>
+<body>
+    <div class="box"></div>
+    <script>
+        window.addEventListener('scroll',()=>{
+             if(scrollY> 300)
+             {
+                document.querySelector('.box').classList.add('show')
+             }
+             else 
+             {
+                document.querySelector('.box').classList.remove('show')
+             }
+        })
+
+        let aa='2+3'
+        console.log(eval(aa))
+    </script>
+</body>
+</html>

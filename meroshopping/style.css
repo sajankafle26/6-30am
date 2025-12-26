@@ -1,0 +1,19 @@
+.top li 
+{
+    display: flex;
+    gap: 3px;
+    align-items: center;
+}
+.title
+{
+    position: relative;
+}
+.title::before
+{
+    content: '';
+    position: absolute;
+    border: 6px solid;
+    border-color: red transparent transparent transparent;
+    left: 40px;
+    top: 100%;
+}

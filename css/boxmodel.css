@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=Momo+Signature&display=swap');
+.box
+{
+    width: 200px;  
+    background: skyblue;
+    text-align: justify;
+    padding: 20px 30px;
+    box-sizing: border-box;
+    margin: 40px;
+}
+.container 
+{
+    width: 700px; height: 200px; background: green;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: left;
+    /* left right center justify */
+    text-decoration: underline;
+    /* underline overline line-through none */
+    text-transform: uppercase;
+    /* lowercase capitalize uppercase none */
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    font-family: "Momo Signature", cursive;;
+    color: aqua;
+    line-height: 40px;
+    letter-spacing: -2px;
+    word-spacing: 10px;
+}
+ 
+.a 
+{
+    font-size: 66px;
+}
+.b 
+{
+    color: brown;
+}

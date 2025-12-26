@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .qq {
+            background: green;
+            color: #fff;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>This is website</h1>
+    <button onclick="document.querySelector('h1').style.display='none'">hide</button>
+    <button onclick="document.querySelector('h1').style.display='block'">show</button>
+    <button onclick="document.querySelector('h1').style.background='red'">bg</button>
+    <button onclick="document.querySelector('h1').style.color='yellow'">color</button>
+    <button onclick="document.querySelector('h1').style.fontSize='77px'">fontSize</button>
+    <button onclick="document.querySelector('h1').style.marginLeft='99px'">MarginLeft</button>
+    
+    <button onclick="document.querySelector('h1').classList.add('qq')">add Class</button>
+    <button onclick="document.querySelector('h1').classList.remove('qq')">remove Class</button>
+    <button onclick="document.querySelector('h1').classList.toggle('qq')">togle Class</button>
+</body>
+
+</html>

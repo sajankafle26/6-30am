@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Online Shopping Dashboard</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.datatables.net/2.3.5/css/dataTables.dataTables.min.css">
+  <!-- Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <style>
+      body {
+          background: #f5f6fa;
+      }
+      .sidebar {
+          height: 100vh;
+          background: #1f2937;
+          color: #fff;
+      }
+      .sidebar a {
+          color: #d1d5db;
+          padding: 12px 20px;
+          display: block;
+          text-decoration: none;
+          font-size: 15px;
+      }
+      .sidebar a:hover {
+          background: #374151;
+          color: #fff;
+      }
+      .stats-card {
+          border-radius: 15px;
+          padding: 20px;
+      }
+      .thumb {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.btn-sm {
+    padding: 4px 10px;
+}
+
+.modal input, .modal select, .modal textarea {
+    border-radius: 8px;
+}
+
+.card-header {
+    font-weight: 600;
+}
+
+.table td {
+    vertical-align: middle;
+}
+
+  </style>
+</head>
+
+<body>
+
+<div class="container-fluid">
+  <div class="row">
+
+    <!-- SIDEBAR -->
+    <div class="col-lg-2 sidebar p-0">
+      <h4 class="text-center py-4 border-bottom">SHOP ADMIN</h4>
+      <a href="dashboard.html"><i class="fa-solid fa-gauge"></i> Dashboard</a>
+      <a href="product.html"><i class="fa-solid fa-box"></i> Products</a>
+      <a href="orders.html"><i class="fa-solid fa-cart-shopping"></i> Orders</a>
+      <a href="customers.html" class="active"><i class="fa-solid fa-users"></i> Customers</a>
+      <a href="#"><i class="fa-solid fa-chart-line"></i> Analytics</a>
+      <a href="#"><i class="fa-solid fa-gear"></i> Settings</a>
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="col-lg-10 p-4">
+
+      <!-- TOP NAV -->
+      <nav class="navbar navbar-light bg-white shadow-sm mb-4 rounded">
+        <div class="container-fluid">
+          <span class="navbar-brand mb-0 h5 fw-bold">Customers</span>
+
+          <div class="d-flex align-items-center">
+            <!-- Profile Dropdown -->
+            <div class="dropdown me-3">
+              <i class="fa-solid fa-user-circle fs-5 dropdown-toggle" role="button" data-bs-toggle="dropdown"></i>
+              <ul class="dropdown-menu dropdown-menu-end shadow">
+                <li><a class="dropdown-item" href="setting.html"><i class="fa-solid fa-gear me-2"></i> Settings</a></li>
+                <li><a class="dropdown-item text-danger" href="login.html">
+                  <i class="fa-solid fa-right-from-bracket me-2"></i> Logout</a></li>
+              </ul>
+            </div>
+
+            <!-- Notification -->
+            <button type="button" class="btn position-relative">
+              <i class="fa-solid fa-bell fs-4"></i>
+              <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+                4
+              </span>
+            </button>
+          </div>
+        </div>
+      </nav>
+
+      <!-- CUSTOMER TABLE -->
+      <div class="card shadow-sm">
+        <div class="card-header bg-white">Customer List</div>
+
+        <div class="card-body">
+
+          <table class="table table-hover">
+            <thead class="table-light">
+              <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Orders</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+
+            <tbody>
+
+              <tr>
+                <td>2001</td>
+                <td>Archana Kafle</td>
+                <td>archana@gmail.com</td>
+                <td>12</td>
+                <td>
+                  <button class="btn btn-primary btn-sm" 
+                          onclick="showCustomerDetails('2001','Archana Kafle','archana@gmail.com','9841000001','Kathmandu, Nepal','12')">
+                    View Details
+                  </button>
+                </td>
+              </tr>
+
+              <tr>
+                <td>2002</td>
+                <td>Sajan Kafle</td>
+                <td>sajan@gmail.com</td>
+                <td>4</td>
+                <td>
+                  <button class="btn btn-primary btn-sm"
+                          onclick="showCustomerDetails('2002','Sajan Kafle','sajan@gmail.com','9800000000','Pokhara, Nepal','4')">
+                    View Details
+                  </button>
+                </td>
+              </tr>
+
+            </tbody>
+          </table>
+
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+
+<!-- CUSTOMER DETAILS MODAL -->
+<div class="modal fade" id="customerModal">
+  <div class="modal-dialog">
+    <div class="modal-content">
+
+      <div class="modal-header">
+        <h5 class="modal-title">Customer Details</h5>
+        <button class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+
+      <div class="modal-body">
+
+        <p><strong>ID:</strong> <span id="c_id"></span></p>
+        <p><strong>Name:</strong> <span id="c_name"></span></p>
+        <p><strong>Email:</strong> <span id="c_email"></span></p>
+        <p><strong>Phone:</strong> <span id="c_phone"></span></p>
+        <p><strong>Address:</strong> <span id="c_address"></span></p>
+        <p><strong>Total Orders:</strong> <span id="c_orders"></span></p>
+
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.datatables.net/2.3.5/js/dataTables.min.js"></script>
+<script src="js/bootstrap.bundle.min.js"></script>
+<script>
+    let table = new DataTable('#myTable');
+ 
+function showCustomerDetails(id, name, email, phone, address, orders) {
+  document.getElementById("c_id").textContent = id;
+  document.getElementById("c_name").textContent = name;
+  document.getElementById("c_email").textContent = email;
+  document.getElementById("c_phone").textContent = phone;
+  document.getElementById("c_address").textContent = address;
+  document.getElementById("c_orders").textContent = orders;
+
+  var modal = new bootstrap.Modal(document.getElementById('customerModal'));
+  modal.show();
+}
+ 
+
+</script>
+</body>
+</html>

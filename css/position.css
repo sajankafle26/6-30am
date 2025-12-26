@@ -1,0 +1,47 @@
+.box {
+    width: 150px;
+    height: 150px;
+}
+
+.a {
+    background: skyblue;
+    position: relative;
+    left: 100px;
+    top: 30px;
+}
+
+.b {
+    background: green;
+    position: fixed;
+    right: 0;
+    bottom: 0;
+}
+body 
+{
+    height: 1900px;
+}
+.c 
+{
+    background: orange;
+    position: sticky;
+    top: 0;
+}
+.abc, .bcd, .efg
+{
+    width: 60px; height: 60px; position: absolute;
+}
+.abc {
+    background: red; top: 0; right: 0; z-index: 2;
+}
+.bcd {
+    background: brown; top: 15px; right: 15px;
+    z-index: 3;
+}
+.efg {
+    background: yellow; bottom: 0px; left:0px;
+}
+.classroom
+{
+    width: 500px; height: 500px; border: 2px solid #000;
+    position: relative;
+}

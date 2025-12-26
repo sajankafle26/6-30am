@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+</head>
+
+<body>
+    <div id="demo"></div>
+    <script type="text/babel">
+        let fname = <h1>sajan</h1>
+        //The children Prop
+        function FrontendLayout({ children }) {
+            return (
+                <>
+                    <h1>Header</h1>
+                    {children}
+                    <h2>Footer</h2>
+                </>
+            )
+        }
+        function Home() {
+            return (
+                <>
+                    <FrontendLayout>
+                        <h3>Home Page</h3>
+                    </FrontendLayout>
+                </>
+            )
+        }
+        function Header() {
+            return (
+                <h1>This is header</h1>
+            )
+        }
+        function Services(props) {
+            return (
+                <h1>This is {props.title} {props.subtitle} Services</h1>
+            )
+        }
+
+        let categoryList=['cloth','shoes', 'food', 'watch']
+        function Category()
+        {
+            return(
+                <>
+                {categoryList.map(a=><li key={a}>{a}</li>)}
+                </>
+            )
+        }
+
+        let productList=[
+            {id:1, title: "Product 1", price: 200},  {id:2, title: "Product 2", price: 200},  {id:3, title: "Product 3", price: 200}
+        ]
+        function Product()
+        {
+            return (
+                <>
+                 {productList.map(a=><li key={a.id}>{a.title}</li>)}
+                </>
+            )
+        }
+
+
+        function App() {
+            return (
+                <>
+                <Product/>
+                <Category/>
+                    <Home />
+                    <h1>This is app </h1><h2>hello</h2> <Header />
+                    <Services title="SEO" subtitle="digital" />
+                    <Services title="WEB" />
+                    <Services title="Hosting" />
+                </>
+            )
+        }
+        ReactDOM.createRoot(document.getElementById('demo')).render(<App />)
+    </script>
+</body>
+
+</html>

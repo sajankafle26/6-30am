@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        p{ color: orange;}
+        #a{ background: green;}
+        .demo{ background: lightgreen;}
+        *{ margin: 0; padding: 0; box-sizing: border-box;}
+        .comb p { color: red;} /*Descendant Combinator */
+        .comb > p { background: orange;} /* child Combinator */
+        .comb + p { text-decoration: underline;} /*Adjacent Sibling Combinator */ 
+        .comb ~ p { font-size: 10px;} /* General Sibling Combinator*/
+    </style>
+</head>
+<body>
+    selector in css 
+    1. general selector 
+        (element, class, id, Universal Selector)
+    2. Combinator Selectors
+    3. Pseudo selector
+    4. Attribute selector
+    <p>hello</p>
+    <div id="a">Hi</div>
+    <div class="demo">Hello</div>
+
+    <div class="comb">
+        <p>Lorem ipsum dolor sit.</p>
+        <div class="child">
+            <p>ram</p>
+        </div>
+    </div>
+    <p>sita</p> <p>rita</p>
+</body>
+</html>

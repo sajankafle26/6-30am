@@ -1,0 +1,22 @@
+.main 
+{
+    width: 500px;
+    height: 500px;
+    background-color: pink;
+    background-image: url(https://images.stockcake.com/public/4/0/3/4035579d-5ff2-427f-95df-a2956753e51d_large/ethereal-purple-flower-stockcake.jpg);
+    background-size: 100px 100px; /*width Height*/
+    background-repeat: no-repeat;
+    /* repeat, no-repeat, repeat-x, repeat-y */
+    background-position: left top; /*x, y */
+    background-attachment: fixed;
+}
+.box
+{
+    height: 450px;
+    background: linear-gradient(green, blue, yellow);
+}
+.box1 
+{
+    height: 450px;
+    background: radial-gradient(lightgreen, green);
+}

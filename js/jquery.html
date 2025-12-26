@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 title="abc">Jquery.com</h1>
+    <button class="a">hide</button>
+    <button class="b">show</button>
+    <button class="c">toggle</button>
+
+    <button class="d">slideToggle</button>
+
+    <button class="e">fadeToggle</button>
+
+     <button class="f">toggleClass</button>
+
+     <button class="g">append</button>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script>
+         $('.g').mouseleave(()=>{
+            $('h1').apend('<input>')
+        })
+         $('.f').click(()=>{
+            $('h1').toggleClass('new')
+        })
+        $('.a').click(()=>{
+            $('h1').hide()
+        })
+        $('.b').click(()=>{
+            $('h1').show()
+        })
+         $('.c').click(()=>{
+            $('h1').toggle()
+        })
+         $('.d').click(()=>{
+            $('h1').slideToggle()
+        })
+         $('.e').click(()=>{
+            $('h1').fadeToggle(5000)
+        })
+        
+    </script>
+</body>
+</html>

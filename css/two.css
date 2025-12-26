@@ -1,0 +1,27 @@
+.header 
+{
+    background: lightgreen;
+}
+.menu 
+{
+    background: green;
+    color: yellow;
+}
+header , footer
+{
+    background: lightgreen;
+}
+nav 
+{
+     background: green;
+    color: yellow;
+}
+.banner
+{
+    background: pink;
+}
+.quote 
+{
+    background: blueviolet;
+    color: yellow;
+}

@@ -1,0 +1,43 @@
+.child
+{
+    border: 2px solid #000;
+    padding: 40px;
+    width: 550px;
+}
+.parent 
+{
+    background: skyblue;
+    display: flex;
+    /*flex, inline-flex*/
+    flex-direction:row ;
+    /*row column row-reverse column-reverse */
+    flex-wrap:wrap;
+    /* nowrap wrap wrap-reverse */
+    justify-content:start;
+    /* start end center space-between space-around space-evenly */
+    height: 450px;
+    align-items:start;
+    /* stretch start end center  baseline */
+    align-content:start;
+}
+
+.box
+{
+    border: 2px solid red; padding: 40px;
+}
+.parent1
+{
+    display: flex; height: 300px; background: pink;
+}
+.a {
+    flex-basis: 400px; align-self: start; order: 4;
+}
+.b {
+    flex-grow: 1; align-self: center; order: 1;
+}
+.c{
+    flex-grow: 1; align-self: end; order: 2;
+}
+.d{
+    order: 3;
+}

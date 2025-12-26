@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* p::first-letter {
+            font-size: 55px;
+            color: olivedrab;
+        } */
+
+        p::first-line {
+            background: skyblue;
+        }
+
+        ::selection {
+            background: red;
+            color: yellow;
+        }
+
+        ::placeholder {
+            color: red;
+        }
+
+        ::marker {
+            color: chartreuse;
+        }
+        .box p { position: relative;}
+        .box p::before{ content: '+++'; padding-right: 10px;}
+        .box p::after{ content: 'sir'; color: red; position: absolute; top: -20px; left: 40px;}
+    </style>
+</head>
+
+<body>
+    <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Perferendis unde exercitationem sint, praesentium
+        expedita fugiat, similique consequatur, accusantium qui autem nisi recusandae dolorum. Nemo cumque vel nostrum
+        minus autem iste.</p>
+    <input type="text" name="" placeholder="Enter full Name">
+    <ul>
+        <li>home</li>
+    </ul>
+    <div class="box">
+        <p>Lorem ipsum dolor sit.</p>
+        <p>Lorem ipsum dolor sit.</p>
+    </div>
+</body>
+
+</html>

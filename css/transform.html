@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box{ width: 200px; height: 200px; transition: 3s;}
+        .a{ background: green; }
+        .a:hover { transform: skew(30deg, 20deg);}
+
+        .b{ background: orange; transform-origin: left top;}
+        .b:hover{ transform: scale(2, 1.5); }
+
+        .c{ background: blue; }
+        .c:hover { transform: translate(-50%, -50%);}
+
+        .center{ width: 350px; height: 350px; background: blueviolet; position: absolute; left: 50%; top: 50%; transform: translate(-50%,-50%); overflow: hidden;}
+        img{ width: 100%; height: 100%; transition: 4s;}
+        .center:hover img{ transform: scale(2);}
+        .center::after{ content: ''; position: absolute; width: 100%; height: 100%; background: linear-gradient(#ff000005, #000100d5);    left: 0; top: 0;}
+        .center h3{ position: absolute; bottom: 20px; left: 20px; color: #fff; z-index: 2;}
+    </style>
+</head>
+<body>
+    <!-- <div class="box a">skew</div>
+    <div class="box b">scale</div>
+    <div class="box c">translateX</div> -->
+    <div class="center">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTd_R4FqbPufQpdk_uNfn7PuE6uQ9lfQ704Pw&s" alt="">
+        <h3>Lorem ipsum dolor sit amet.</h3>
+    </div>
+</body>
+</html>

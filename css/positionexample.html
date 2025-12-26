@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{ margin: 0; padding: 0; box-sizing: border-box;}
+        .box{ margin: 100px 0; width: 300px; background: red; color: white; padding: 20px;}
+        .box img{ width: 100%; position: relative; top: -40px;}
+        .main{ width: 400px; position: relative;}
+        .content{ position: absolute; bottom: 0; left: 0; padding: 10px; background: #000000a3; color: #fff; width: 100%; display: none;}
+        .main:hover .content{ display: block;}
+        nav ul{ display: flex; gap: 30px; list-style: none;}
+        nav ul ul { display: none;}
+        nav li:hover ul{ display: block;}
+    </style>
+</head>
+<body>
+    <div class="box">
+        <img src="https://nnjs.org.np/files/uploads/1621426262.png" alt="">
+        <h2>Eye glasses prescribed & trainings delivered</h2>
+    </div>
+
+    <div class="main">
+        <img width="100%" src="https://nnjs.org.np/images/programs/1615449617.jpg" alt="">
+        <div class="content">
+            Eye Health education program
+        </div>
+    </div>
+
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li>About Us 
+                <ul>
+                    <li>Mission</li>
+                    <li>Vission</li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+</body>
+</html>

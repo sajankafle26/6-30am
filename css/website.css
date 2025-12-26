@@ -1,0 +1,32 @@
+*{
+    margin: 0; padding: 0; box-sizing: border-box;
+}
+header 
+{
+    background: skyblue;
+    padding: 20px 0;
+}
+.container
+{
+    width: 1200px; margin: auto;  
+}
+.flex 
+{
+    display: flex; justify-content: space-between;
+}
+nav 
+{
+    background: green; padding: 10px 0; color: white;
+}
+.box 
+{
+    border: 2px solid red; padding: 20px;
+}
+footer
+{
+    background: green; text-align: center; padding: 10px;
+}
+.my 
+{
+    margin: 20px 0;
+}

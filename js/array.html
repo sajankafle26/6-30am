@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let category = ['cloth', 'food', 'book', 'shoes']
+        //array.map((a)=>)
+        category.map((a) => document.write(`<h2>${a}</h2>`))
+
+        let age = [1, 30, 24, 60, 90]
+        age.map((a) => document.write(`${a + 5}<br>`))
+
+
+        //object (key:value)
+        let family1 = { sir: 'sajan', son1: 'aarambha', son2: 'aasrahav' }
+        console.log(family1.son2)
+
+        let student = [
+            { id: 1, name: 'sajan', edu: "ME" },
+            { id: 2, name: 'rita', edu: 'B' },
+            { id: 3, name: 'Gita', edu: 'B' },
+            { id: 4, name: 'Sita', edu: 'ME' },
+        ]
+        document.write(student[2].name)
+        student.map((a)=>document.write(`<h3>${a.id} :- ${a.name} </h3>`))
+
+        let filter =student.filter((a)=>a.edu=='ME')
+        console.log(filter)
+        filter.map((a)=>document.write(`<h3>${a.name}</h3>`))
+    </script>
+</body>
+
+</html>
